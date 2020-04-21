@@ -9,7 +9,7 @@ nuestros cambios fueron enviados y colocados encima del estado actual de la rama
 crear branches para no hacer commit directamente a master
 
 **-¿Qué estrategia propondrían para evitar esta situación?**
-realizar un pull para traernos el último cambio del repositorio
+realizar un pull para traernos el último cambio del repositorio y
 crear branches para no hacer commit directamente a master
 
 
