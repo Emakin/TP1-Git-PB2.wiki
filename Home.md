@@ -17,7 +17,7 @@ crear branches para no hacer commit directamente a master
 **¿Qué acción realiza el parámetro -b?**
 crea una nueva rama develop y nos posiciona en ella
 
-### Realizar en el repositorio remoto un merge request
+### **9.Realizar en el repositorio remoto un merge request**
 **¿Qué diferencias notaron en el proceso?**
 Al hacer el merge resquet, github nos pidio solucionar
 
