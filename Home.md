@@ -3,7 +3,7 @@ Welcome to the TP1-Git-PB2 wiki!
 ### **5. Realizar un commit y push al repositorio remoto y responder:**
 
 **-¿Qué sucedió cuando se intento hacer el segundo push?**
-Provoco un conflicto
+No podíamos hacer el push
 
 **-¿Qué acciones hay que tomar antes de realizar el push?**
 crear branches para no hacer commit directamente a master
@@ -19,9 +19,9 @@ crea una nueva rama develop y nos posiciona en ella
 
 ### Realizar en el repositorio remoto un merge request
 **¿Qué diferencias notaron en el proceso?**
-se fusionaron los branch y quedaron iguales
+Al hacer el merge resquet, github nos pidio solucionar
 
 **¿Qué estrategia utilizarían para evitar conflictos?**
--Hacer comentarios mas precisos sobre los cambios de los branchs
--Hacer pull con mayor frecuencia, especialmente antes de empezar una nueva tarea
--Establecer una convención que rija el proyecto a la hora de escribir el código
+1. Hacer comentarios mas precisos sobre los cambios de los branchs
+1. Hacer pull con mayor frecuencia, especialmente antes de empezar una nueva tarea
+1. Establecer una convención que rija el proyecto a la hora de escribir el código
