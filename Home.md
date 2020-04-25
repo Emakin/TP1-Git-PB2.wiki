@@ -3,7 +3,7 @@ Welcome to the TP1-Git-PB2 wiki!
 ### **5. Realizar un commit y push al repositorio remoto y responder:**
 
 **-¿Qué sucedió cuando se intento hacer el segundo push?**
-nuestros cambios fueron enviados y colocados encima del estado actual de la rama master
+Provoco un conflicto
 
 **-¿Qué acciones hay que tomar antes de realizar el push?**
 crear branches para no hacer commit directamente a master
@@ -17,3 +17,11 @@ crear branches para no hacer commit directamente a master
 **¿Qué acción realiza el parámetro -b?**
 crea una nueva rama develop y nos posiciona en ella
 
+### Realizar en el repositorio remoto un merge request
+**¿Qué diferencias notaron en el proceso?**
+se fusionaron los branch y quedaron iguales
+
+**¿Qué estrategia utilizarían para evitar conflictos?**
+-Hacer comentarios mas precisos sobre los cambios de los branchs
+-Hacer pull con mayor frecuencia, especialmente antes de empezar una nueva tarea
+-Establecer una convención que rija el proyecto a la hora de escribir el código
